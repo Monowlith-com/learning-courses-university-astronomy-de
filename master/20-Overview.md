@@ -2,9 +2,9 @@
 document_id: university_astronomy_de:_index
 series_id: university_astronomy_de:_index
 series_part: 2
-document_version: 1.0.2
+document_version: "1.0.3"
 created: '2026-11-27'
-updated: '2026-11-29'
+updated: "2026-12-01"
 title: Kursübersicht – Universität · Astronomie
 author: Stephan Kühn
 document_type: Kursübersicht

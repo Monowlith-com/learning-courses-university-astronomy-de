@@ -2,9 +2,9 @@
 document_id: university_astronomy_de:studienweg
 series_id: university_astronomy_de:_index
 series_part: 95
-document_version: 1.0.3
+document_version: "1.0.4"
 created: '2026-11-27'
-updated: '2026-11-29'
+updated: "2026-12-01"
 title: Studienweg – Astronomie
 author: Stephan Kühn
 document_type: Studienweg

@@ -2,9 +2,9 @@
 document_id: university_astronomy_de:quellenverzeichnis
 series_id: university_astronomy_de:_index
 series_part: 96
-document_version: "1.2.0"
+document_version: "1.2.1"
 created: '2026-11-27'
-updated: "2026-11-29"
+updated: "2026-12-01"
 title: Quellenverzeichnis – Astronomie
 author: Stephan Kühn
 document_type: Quellenverzeichnis
@@ -34,7 +34,7 @@ Die Texte, Rechenbeispiele und Lehrgrafiken sind eigene didaktische Ausarbeitung
 - [OpenStax – Astronomy 2e, Ch. 16: The Sun: A Nuclear Powerhouse (Summary)](https://openstax.org/books/astronomy-2e/pages/16-summary) · Ch. 16, Summary; Lektionen: [M5-L2](30-M05-L02.md), [M8-L2](30-M08-L02.md) · Zuletzt abgerufen: 2026-11-29
 - [OpenStax – Measuring Stellar Masses](https://openstax.org/books/astronomy-2e/pages/18-2-measuring-stellar-masses) · §18.2; Lektionen: [M5-L1](30-M05-L01.md) · Zuletzt abgerufen: 2026-11-29
 - [OpenStax – Astronomy 2e, Ch. 18: The Stars: A Celestial Census (Summary)](https://openstax.org/books/astronomy-2e/pages/18-summary) · Ch. 18, Summary; Lektionen: [M5-L1](30-M05-L01.md) · Zuletzt abgerufen: 2026-11-29
-- [OpenStax – Astronomy 2e, Ch. 19: Celestial Distances (Summary)](https://openstax.org/books/astronomy-2e/pages/19-summary) · §§19.1–19.4: Parallaxe, Leuchtkraft und Entfernungsskala · Lektionen: [M1-L2](30-M01-L02.md), [M2-L1](30-M02-L01.md), [M7-L1](30-M07-L01.md) · Zuletzt abgerufen: 2026-11-29
+- [OpenStax – Astronomy 2e, Ch. 19: Celestial Distances (Summary)](https://openstax.org/books/astronomy-2e/pages/19-summary) · §§19.1–19.4: Parallaxe, Leuchtkraft und Entfernungsskala · Lektionen: [M1-L2](30-M01-L02.md), [M2-L1](30-M02-L01.md), [M7-L1](30-M07-L01.md); Verwendung: [Einführung](10-Introduction.md) · Zuletzt abgerufen: 2026-11-29
 - [OpenStax – Astronomy 2e, Ch. 2: Observing the Sky: The Birth of Astronomy (Summary)](https://openstax.org/books/astronomy-2e/pages/2-summary) · §2.4: heliozentrisches Modell und Teleskopbeobachtung / Ch. 2, Summary · Verwendung: [Einführung](10-Introduction.md), [M1-L1](30-M01-L01.md) · Zuletzt abgerufen: 2026-11-29
 - [OpenStax – Astronomy 2e, Ch. 20: Between the Stars: Gas and Dust in Space (Summary)](https://openstax.org/books/astronomy-2e/pages/20-summary) · Ch. 20, Summary; Lektionen: [M6-L1](30-M06-L01.md) · Zuletzt abgerufen: 2026-11-29
 - [OpenStax – Astronomy 2e, Ch. 21: The Birth of Stars and the Discovery of Planets outside the Solar System (Summary)](https://openstax.org/books/astronomy-2e/pages/21-summary) · Ch. 21, Summary; Lektionen: [M4-L3](30-M04-L03.md), [M6-L1](30-M06-L01.md), [M8-L3](30-M08-L03.md) · Zuletzt abgerufen: 2026-11-29
@@ -50,19 +50,19 @@ Die Texte, Rechenbeispiele und Lehrgrafiken sind eigene didaktische Ausarbeitung
 - [OpenStax – Astronomy 2e, Ch. 29: The Big Bang (Summary)](https://openstax.org/books/astronomy-2e/pages/29-summary) · Ch. 29, Summary; Lektionen: [M7-L1](30-M07-L01.md), [M7-L2](30-M07-L02.md), [M7-L3](30-M07-L03.md) · Zuletzt abgerufen: 2026-11-29
 - [OpenStax – Newton’s Universal Law of Gravitation](https://openstax.org/books/astronomy-2e/pages/3-3-newtons-universal-law-of-gravitation) · §3.3: Newtons Gravitationsgesetz und Abstandsquadratgesetz · Lektionen: [M1-L3](30-M01-L03.md) · Zuletzt abgerufen: 2026-11-29
 - [OpenStax – Astronomy 2e, Ch. 3: Orbits and Gravity (Summary)](https://openstax.org/books/astronomy-2e/pages/3-summary) · §§3.1–3.3: Keplersche Bahnen und Gravitation / Ch. 3, Summary · Verwendung: [Einführung](10-Introduction.md), [M1-L3](30-M01-L03.md) · Zuletzt abgerufen: 2026-11-29
-- [OpenStax – Astronomy 2e, Ch. 4: Earth, Moon, and Sky (Summary)](https://openstax.org/books/astronomy-2e/pages/4-summary) · §§4.1, 4.3: Himmelskoordinaten und Zeitmessung · Lektionen: [M1-L1](30-M01-L01.md) · Zuletzt abgerufen: 2026-11-29
+- [OpenStax – Astronomy 2e, Ch. 4: Earth, Moon, and Sky (Summary)](https://openstax.org/books/astronomy-2e/pages/4-summary) · §§4.1, 4.3: Himmelskoordinaten und Zeitmessung · Lektionen: [M1-L1](30-M01-L01.md); Verwendung: [Einführung](10-Introduction.md) · Zuletzt abgerufen: 2026-11-29
 - [OpenStax – The Electromagnetic Spectrum](https://openstax.org/books/astronomy-2e/pages/5-2-the-electromagnetic-spectrum) · §5.2: Spektralbereiche und atmosphärische Transmission · Lektionen: [M2-L2](30-M02-L02.md) · Zuletzt abgerufen: 2026-11-29
 - [OpenStax – Astronomy 2e, Ch. 5: Radiation and Spectra (Summary)](https://openstax.org/books/astronomy-2e/pages/5-summary) · §§5.1–5.3: Strahlung und Spektralanalyse / Ch. 5, Summary · Verwendung: [Einführung](10-Introduction.md), [M2-L1](30-M02-L01.md), [M2-L2](30-M02-L02.md), [M2-L3](30-M02-L03.md) · Zuletzt abgerufen: 2026-11-29
 - [OpenStax – Astronomy 2e, Ch. 6: Astronomical Instruments (Summary)](https://openstax.org/books/astronomy-2e/pages/6-summary) · §§6.1–6.3: Detektoren, Teleskope und adaptive Optik / Ch. 6, Summary · Verwendung: [Einführung](10-Introduction.md), [M3-L1](30-M03-L01.md), [M3-L2](30-M03-L02.md), [M3-L3](30-M03-L03.md), [M8-L3](30-M08-L03.md) · Zuletzt abgerufen: 2026-11-29
 - [OpenStax – Astronomy 2e, Ch. 7: Other Worlds: An Introduction to the Solar System (Summary)](https://openstax.org/books/astronomy-2e/pages/7-summary) · Ch. 7, Summary; Lektionen: [M4-L1](30-M04-L01.md), [M4-L2](30-M04-L02.md) · Zuletzt abgerufen: 2026-11-29
 - [NASA – Hubble’s Gravitational Lenses](https://science.nasa.gov/mission/hubble/science/universe-uncovered/hubbles-gravitational-lenses/) · Gravitational lenses; Lektionen: [M8-L1](30-M08-L01.md) · Zuletzt abgerufen: 2026-11-29
 - [NRAO – Essential Radio Astronomy, Chapter 3](https://www.cv.nrao.edu/~sransom/web/Ch3.html) · §3.7.1; Lektionen: [M3-L3](30-M03-L03.md) · Zuletzt abgerufen: 2026-11-29
-- [ESO – VIMOS Exposure Time Calculator Help](https://www.eso.org/observing/etc/doc/vimos/helpvimos.html) · §2.2, §6; Lektionen: [M3-L2](30-M03-L02.md), [M3-L3](30-M03-L03.md) · Zuletzt abgerufen: 2026-11-29
+- [ESO – VIMOS Exposure Time Calculator Help](https://www.eso.org/observing/etc/doc/vimos/helpvimos.html) · §2.2, §6; Lektionen: [M3-L2](30-M03-L02.md), [M3-L3](30-M03-L03.md); Verwendung: [Einführung](10-Introduction.md) · Zuletzt abgerufen: 2026-11-29
 
 - [Astropy – Lomb-Scargle Periodograms](https://docs.astropy.org/en/stable/timeseries/lombscargle.html) · Peak Significance and False Alarm Probabilities: bedingte Wahrscheinlichkeit und Abhängigkeit vom Frequenzraster · Verwendung: [M11-L5](30-M11-L05.md), [M22-L3](30-M22-L03.md), [M22-L4](30-M22-L04.md) · Zuletzt abgerufen: 2026-11-29
 - [NASA Exoplanet Archive – Transiting Planet Resources in the Exoplanet Archive](https://exoplanetarchive.ipac.caltech.edu/docs/transit.html) · Technique Overview und Tools: Transitlichtkurven und Ephemeriden; keine Quelle der synthetischen Daten · Verwendung: [Einführung](10-Introduction.md), [M22-L1](30-M22-L01.md), [M22-L2](30-M22-L02.md) · Zuletzt abgerufen: 2026-11-29
 - [National Academies (2019) – Reproducibility and Replicability in Science, Summary](https://www.nationalacademies.org/read/25303/chapter/3) · Summary: bestätigende Forschung, Reproduktion mit gleichen Eingaben und Replikation mit neuen Daten · Verwendung: [Einführung](10-Introduction.md), [M22-L1](30-M22-L01.md), [M22-L4](30-M22-L04.md) · Zuletzt abgerufen: 2026-11-29
-- [OpenStax – Astronomy 2e, 1.1 The Nature of Astronomy](https://openstax.org/books/astronomy-2e/pages/1-1-the-nature-of-astronomy) · §1.1: Gegenstand und Entwicklung des Universums · Verwendung: [Einführung](10-Introduction.md) · Zuletzt abgerufen: 2026-11-29
+- [OpenStax – Astronomy 2e, 1.1 The Nature of Astronomy](https://openstax.org/books/astronomy-2e/pages/1-1-the-nature-of-astronomy) · §1.1: Gegenstand und Entwicklung des Universums; Verwendung: [Einführung](10-Introduction.md) · Zuletzt abgerufen: 2026-11-29
 
 ### Quellenkandidaten der Erweiterung (Prüfung offen)
 
@@ -203,3 +203,19 @@ Die Texte, Rechenbeispiele und Lehrgrafiken sind eigene didaktische Ausarbeitung
 - [University of Edinburgh – Galaxies and Cosmology](https://www.drps.ed.ac.uk/26-27/dpt/cxphys10112.htm) · PHYS10112, description/outcomes; Struktur und Niveau; siehe [Studienweg](50-Study-Path.md) · Zuletzt abgerufen: 2026-11-29
 
 [Kursübersicht](20-Overview.md)
+
+## Einführung – Quellenzuordnung {#S3}
+
+[Einführung](10-Introduction.md#S9) verwendet die folgenden oben aufgeführten Quellen:
+
+- OpenStax – Astronomy 2e, 1.1 The Nature of Astronomy
+- OpenStax – Astronomy 2e, Ch. 2: Observing the Sky: The Birth of Astronomy (Summary)
+- OpenStax – Astronomy 2e, Ch. 3: Orbits and Gravity (Summary)
+- OpenStax – Astronomy 2e, Ch. 5: Radiation and Spectra (Summary)
+- OpenStax – Astronomy 2e, Ch. 6: Astronomical Instruments (Summary)
+- OpenStax – Astronomy 2e, Ch. 28: The Evolution and Distribution of Galaxies (Summary)
+- NASA Exoplanet Archive – Transiting Planet Resources in the Exoplanet Archive
+- National Academies (2019) – Reproducibility and Replicability in Science, Summary
+- OpenStax – Astronomy 2e, Ch. 4: Earth, Moon, and Sky (Summary)
+- OpenStax – Astronomy 2e, Ch. 19: Celestial Distances (Summary)
+- ESO – VIMOS Exposure Time Calculator Help
